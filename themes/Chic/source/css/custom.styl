@@ -1,0 +1,63 @@
+// ==============================
+// Custom style
+// ==============================
+
+// 字体：标题衬线 + 正文无衬线（中英混排）
+$font-display = 'Fraunces', 'Noto Serif SC', Georgia, serif
+$font-body = 'Source Sans 3', 'Noto Sans SC', 'PingFang SC', sans-serif
+
+html
+  font-family $font-body
+
+.nickname
+  font-family $font-display
+  font-weight 550
+  letter-spacing 0.01em
+
+.header-logo
+.navbar-header
+  font-family $font-display
+  font-weight 550
+
+// 社交图标垂直对齐
+.links
+  display flex
+  justify-content center
+  align-items center
+  gap 2px
+
+  a.link-item
+    display inline-flex
+    align-items center
+    justify-content center
+    width 2.2em
+    height 2.2em
+    padding 0
+    line-height 1
+    vertical-align middle
+
+    &:hover
+      background-color transparent
+
+  .iconfont
+  .icon-passkey
+    display inline-flex
+    align-items center
+    justify-content center
+    width 1em
+    height 1em
+    font-size 1.85em
+    line-height 1
+    vertical-align middle
+
+  .iconfont
+    &:before
+      display block
+      line-height 1
+
+  .icon-passkey
+    // 指纹 SVG 视觉更满，略缩小以与 iconfont 光学对齐
+    svg
+      width 0.82em
+      height 0.82em
+      display block
