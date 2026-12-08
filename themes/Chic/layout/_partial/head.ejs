@@ -36,6 +36,7 @@ if (is_archive()){
 <%# favicon %>
 <% if (theme.favicon){ %>
     <link rel="icon" href="<%- url_for(theme.favicon) %>">
+    <link rel="apple-touch-icon" href="<%- url_for('/apple-touch-icon.png') %>">
 <% } %>
 
 <%# fonts %>
